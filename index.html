@@ -5,11 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>Iguana Bank</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+
+      <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] },
+          colors: {
+            bg: 'var(--color-bg)',
+            surface: 'var(--color-surface)',
+            footer: 'var(--color-footer)',
+            accent: 'var(--color-accent)',
+            muted: 'var(--color-muted)',
+            'on-accent': 'var(--color-on-accent)',
+            error: 'var(--color-error)',
+          },
+          borderRadius: { pill: '999px', card: '20px' },
+        }
+      }
+    }
+  </script>
+    <link rel="stylesheet" href="css/styles.css">
+    
 </head>
 <body>
     <header>
         <!-- En este <a> va el logo y tambien el nombre del banco -->
-        <a href="#home"></a>
+        <a href="#home">Iguana Bank</a>
 
         <nav>
             <a href="#about">Nosotros</a>
