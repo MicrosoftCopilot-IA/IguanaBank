@@ -1,0 +1,36 @@
+ .carrusel {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .slides {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Oculta la barra en Firefox */
+  }
+
+  .slides::-webkit-scrollbar {
+    display: none; /* Oculta la barra en Chrome/Safari */
+  }
+
+  .slide {
+    flex: 0 0 100%;
+    scroll-snap-align: start;
+  }       
+
+  .controles {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .controles a {
+    padding: 6px 12px;
+    background: #222;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+  }

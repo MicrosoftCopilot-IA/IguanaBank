@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Iguana Bank</title>
+</head>
+<body>
+    <header>
+        <!-- En este <a> va el logo y tambien el nombre del banco -->
+        <a href="#home"></a>
+
+        <nav>
+            <a href="#about">Nosotros</a>
+            <a href="#products">Productos</a>
+            <a href="#benefits">Beneficios</a>
+        </nav>
+
+        <a href="">Registrarse</a>
+        <a href="">Iniciar Sesion</a>
+
+    </header>
+
+    <main>
+
+    <section id="home">
+
+        <h1>Pon tu dinero a crecer al <span>sol.</span></h1>
+        <h2>Tener tu plata quieta es perder valor. Aquí tus ahorros generan rendimientos diarios con disponibilidad inmediata, cero papeleo y el control total en tu celular.</h2>
+        <a href="#products">Conoce mas</a>
+
+    </section>
+
+    <section id="about">
+        <header>
+            <p>Nosotros</p>
+            <h2>La calma absoluta en el mundo financiero.</h2>
+            <p>Durante décadas, los bancos tradicionales hicieron que manejar tu propio dinero fuera lento, costoso y estresante. Nacimos para demostrar que tu plata puede crecer con total agilidad mientras tú mantienes la tranquilidad absoluta.</p>
+        </header>
+         <div class="carrusel mx-auto mt-10 max-w-3xl">
+                    <div class="slides flex snap-x snap-mandatory overflow-x-auto rounded-2xl border border-borde bg-tarjeta">
+                        <div id="slide-1" class="slide relative flex min-w-full snap-center flex-col items-center gap-5 px-14 py-8 text-center md:flex-row md:text-left">
+                            <a href="#slide-4" aria-label="Anterior" class="absolute left-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❮</a>
+                            <div>
+                                <h3 class="text-lg font-bold text-acento">01. Adaptabilidad sin fricciones</h3>
+                                <p class="mt-2 text-sm">No te pedimos que te ajustes a horarios de oficina ni a trámites de papel. Somos un banco 100% digital que evoluciona contigo y vive en tu celular, disponible 24/7 donde estés.</p>
+                            </div>
+                            <a href="#slide-2" aria-label="Siguiente" class="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❯</a>
+                        </div>
+                        <div id="slide-2" class="slide relative flex min-w-full snap-center flex-col items-center gap-5 px-14 py-8 text-center md:flex-row md:text-left">
+                            <a href="#slide-1" aria-label="Anterior" class="absolute left-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❮</a>
+                            <div>
+                                <h3 class="text-lg font-bold text-acento">02. Agilidad con serenidad</h3>
+                                <p class="mt-2 text-sm">Inspirados en la naturaleza de la iguana: reflejos rápidos para mover tu dinero al instante, pero con la calma de saber que tus ahorros trabajan solos y están protegidos.</p>
+                            </div>
+                            <a href="#slide-3" aria-label="Siguiente" class="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❯</a>
+                        </div>
+                        <div id="slide-3" class="slide relative flex min-w-full snap-center flex-col items-center gap-5 px-14 py-8 text-center md:flex-row md:text-left">
+                            <a href="#slide-2" aria-label="Anterior" class="absolute left-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❮</a>
+                            <div>
+                                <h3 class="text-lg font-bold text-acento">03. Transparencia radical</h3>
+                                <p class="mt-2 text-sm">Eliminamos las sucursales costosas para devolverle ese valor a tu cuenta. Sin cuotas de manejo, sin cobros sorpresa y sin contratos interminables con letras pequeñas.</p>
+                            </div>
+                            <a href="#slide-4" aria-label="Siguiente" class="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❯</a>
+                        </div>
+                        <div id="slide-4" class="slide relative flex min-w-full snap-center flex-col items-center gap-5 px-14 py-8 text-center md:flex-row md:text-left">
+                            <a href="#slide-3" aria-label="Anterior" class="absolute left-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❮</a>
+                            <div>
+                                <h3 class="text-lg font-bold text-acento">04. Fresco por fuera, solido por dentro</h3>
+                                <p class="mt-2 text-sm">Ser un banco relajado con los trámites no significa tomarse tu seguridad a la ligera. Operamos bajo estricta regulación financiera, con protección de depósitos y tecnología de cifrado de nivel bancario para que tu única preocupación sea decidir en qué invertir tu tiempo.</p>
+                            </div>
+                            <a href="#slide-1" aria-label="Siguiente" class="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full bg-fondo text-white hover:text-acento">❯</a>
+                        </div>
+                    </div>
+                    <nav class="controles mt-4 flex justify-center gap-2" aria-label="Diapositivas">
+                        <a href="#slide-1" class="h-2.5 w-2.5 rounded-full bg-acento hover:bg-acento-claro"><span class="sr-only">1</span></a>
+                        <a href="#slide-2" class="h-2.5 w-2.5 rounded-full bg-borde hover:bg-acento"><span class="sr-only">2</span></a>
+                        <a href="#slide-3" class="h-2.5 w-2.5 rounded-full bg-borde hover:bg-acento"><span class="sr-only">3</span></a>
+                        <a href="#slide-4" class="h-2.5 w-2.5 rounded-full bg-borde hover:bg-acento"><span class="sr-only">4</span></a>
+                    </nav>
+                </div>
+            </div>
+    </section>
+
+    <section id="products">
+        <header>
+            <p>Nuestros productos</p>
+            <h2>Herramientas ágiles para que tu plata se mueva a tu ritmo.</h2>
+            <p>Sin filas, sin costos ocultos y con control total desde tu celular. Elige cómo quieres gastar, ahorrar y multiplicar tu dinero.</p>
+        </header>
+        <ul class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                    <li>
+                        <article class="flex h-full gap-4 rounded-xl border border-borde bg-tarjeta p-5 lg:flex-col">
+                            <div>
+                                <h3 class="font-bold text-white">Cuenta & Billetera Inteligente</h3>
+                                <p class="mt-2 text-sm text-suave">Tu centro de mando financiero. Recibe, envía y organiza tu plata en bolsillos separados mientras genera rendimientos diarios de forma automática.</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="flex h-full gap-4 rounded-xl border border-borde bg-tarjeta p-5 lg:flex-col">
+                            <div>
+                                <h3 class="font-bold text-white">Tarjeta Débito Sin Ataduras</h3>
+                                <p class="mt-2 text-sm text-suave">Recolección lícita de pruebas, reconstrucción de hechos y análisis documental.</p>
+                            </div>
+                        </article>
+                    </li>
+                    <li>
+                        <article class="flex h-full gap-4 rounded-xl border border-borde bg-tarjeta p-5 lg:flex-col">
+                            <div>
+                                <h3 class="font-bold text-white">Tarjeta de Crédito Transparente</h3>
+                                <p class="mt-2 text-sm text-suave">Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos.</p>
+                            </div>
+                        </article>
+                    </li>
+                </ul>
+    </section>
+
+    </main>
+</body>
+</html>
