@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Login | Iguana Bank</title>
+    <title>Ingresa | Iguana Bank</title>
 
     <!-- 1. Cargar las tipografías desde Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -17,15 +17,66 @@
 
 </head>
 
+<body class="sm: lg: font-cuerpo bg-black mx-4 my-6 sm:mx-4 sm:my-4 lg:mx-30 lg:my-20 lg:overflow-hidden">
+    <div class="mx-auto max-w-3xl ">
 
-<body class="overflow-hidden font-cuerpo mx-4 my-6 sm:mx-8 sm:my-8 lg:mx-12 lg:my-10 lg:bg-[../assets/IMG/Background/]">
-    <main  class="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-[1.25fr_1fr] gap-8 lg:gap-10 items-stretch">
-        <header class="flex items-center justify-center gap-3 mb-6 sm:mb-8">
-            <img src="../assets/SVG/naturaleza.svg" role="img" alt="icono" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0">
-            <h1 class="text-xl sm:text-2xl font-titulo font-bold">Iguana Bank</h1>
-        </header>
-        <h2></h2>
-    </main>
+        <section id="formulario" class="flex flex-col justify-center bg-white rounded-4xl items-center px-1 sm:px-4 lg:px-15 py-15">
+            <div>
+                <header class="flex items-center gap-3 mb-4 sm:mb-4 sm:mt-4">
+                    <img src="../assets/SVG/naturaleza.svg" role="img" alt="icono" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0">
+                    <h1 class="text-xl sm:text-2xl font-titulo font-bold">Iguana Bank</h1>
+                </header>
+
+                <div class="mb-4 sm:mb-6">
+                    <h2 class="text-3xl sm:text-5xl font-bold font-titulo">Iniciar Sesión</h2>
+                    <p class="mt-2 text-sm sm:text-lg">Sigamos gestionando tus finanzas en pocos minutos.</p>
+                </div>
+
+                <form action="/registro" method="POST" class="flex flex-col gap-x-5 gap-y-4 sm:gap-y-5">
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="nombre" class="text-sm lg:text-lg font-medium ">Número o Correo electrónico</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="celular" class="text-sm lg:text-lg font-medium">Celular</label>
+                        <div class="flex items-stretch rounded-lg border overflow-hidden">
+                            <div class="flex items-center gap-1.5 border-r px-3 py-2.5 text-base shrink-0">
+                                <svg width="24" height="16" viewBox="0 0 3 2" role="img" aria-label="Bandera de Colombia" class="shrink-0">
+                                    <rect width="3" height="1" y="0" fill="#FCD116" />
+                                    <rect width="3" height="0.5" y="1" fill="#003893" />
+                                    <rect width="3" height="0.5" y="1.5" fill="#CE1126" />
+                                </svg>
+                                <span>+57</span>
+                            </div>
+                            <input type="tel" id="celular" name="celular" placeholder="300 123 4567" required
+                                class="w-full min-w-0 px-3.5 py-2.5 text-base">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="password" class="text-sm lg:text-lg font-medium">Contraseña</label>
+                        <input type="password" id="password" name="password" minlength="8"
+                            placeholder="Mínimo 8 caracteres" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-sm lg:text-base">
+                    </div>
+
+                    <div class="sm:col-span-2 mt-1">
+                        <button type="submit" class="w-full rounded-lg px-5 py-3 text-sm lg:text-xl sm:text-base font-semibold cursor-pointer"><a href="../pages/home.html">Iniciar Sesión →</a>
+                            
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="mt-6 sm:mt-3 text-center text-sm lg:text-lg">
+                ¿No tienes cuenta? <a href="register.html" class="underline font-medium">Crear cuenta</a>
+            </div>
+        </section>
+
+    </div>
 </body>
 
 </html>
