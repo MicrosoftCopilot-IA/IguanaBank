@@ -17,18 +17,17 @@
 
 </head>
 
-<body class="overflow-hidden font-cuerpo mx-4 my-6 sm:mx-8 sm:my-8 lg:mx-12 lg:my-10">
-    <div class="mx-auto max-w-6xl grid grid-cols-1 lg:grid-cols-[1.25fr_1fr] gap-8 lg:gap-10 items-stretch">
+<body class="overflow-hidden font-cuerpo bg-black mx-4 my-6 sm:mx-8 sm:my-8 lg:mx-12 lg:my-10">
+    <div class="mx-auto max-w-3xl">
 
-        <!-- Columna izquierda: Logo, encabezado y formulario -->
-        <section id="formulario" class="flex flex-col justify-between px-1 sm:px-4 lg:px-6 py-2">
+        <section id="formulario" class="flex flex-col justify-center bg-white rounded-4xl items-center px-1 sm:px-4 lg:px-6 py-2">
             <div>
-                <header class="flex items-center gap-3 mb-6 sm:mb-8">
+                <header class="flex items-center gap-3 mb-4 sm:mb-4 sm:mt-4">
                     <img src="../assets/SVG/naturaleza.svg" role="img" alt="icono" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0">
                     <h1 class="text-xl sm:text-2xl font-titulo font-bold">Iguana Bank</h1>
                 </header>
 
-                <div class="mb-6 sm:mb-8">
+                <div class="mb-4 sm:mb-6">
                     <h2 class="text-3xl sm:text-4xl font-bold font-titulo">Crear una cuenta</h2>
                     <p class="mt-2 text-sm sm:text-base">Comienza a gestionar tus finanzas en pocos minutos.</p>
                 </div>
@@ -36,7 +35,7 @@
                 <form action="/registro" method="POST" class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-4 sm:gap-y-5">
 
                     <div class="flex flex-col gap-1.5">
-                        <label for="nombre" class="text-sm font-medium">Nombre completo</label>
+                        <label for="nombre" class="text-sm font-medium ">Nombre completo</label>
                         <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required
                             class="w-full rounded-lg border px-3.5 py-2.5 text-sm">
                     </div>
@@ -90,7 +89,7 @@
                     </div>
 
                     <div class="sm:col-span-2 flex items-start gap-2.5 mt-1">
-                        <input type="checkbox" id="terminos" name="terminos" required class="mt-1 shrink-0">
+                        <input type="checkbox" id="terminos" name="terminos" required class="mt-1 shrink-0 accent-[#E7FF00]">
                         <label for="terminos" class="text-xs sm:text-sm leading-relaxed">
                             Acepto los <a href="/terminos" class="underline">Términos y condiciones</a> y la
                             <a href="/privacidad" class="underline">Política de privacidad</a>
@@ -106,15 +105,9 @@
             </div>
 
             <div class="mt-6 sm:mt-3 text-center text-sm">
-                ¿Ya tienes cuenta? <a href="/login" class="underline font-medium">Inicia sesión</a>
+                ¿Ya tienes cuenta? <a href="login.html" class="underline font-medium">Inicia sesión</a>
             </div>
         </section>
-
-        <!-- Columna derecha: Imagen lateral -->
-        <aside class="mt-2 lg:mt-0 rounded-2xl overflow-hidden">
-            <img src="../assets/IMG/Crear cuenta.jpg" alt="Iguana crear cuenta"
-                class="w-full h-64 sm:h-80 lg:h-full object-cover">
-        </aside>
 
     </div>
 </body>
