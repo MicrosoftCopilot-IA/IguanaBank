@@ -1,8 +1,12 @@
 @import "tailwindcss";
 
-:root{
-  --font-sans: 'Plus Jakarta Sans', sans-serif;
+
+:root {
+  --font-sans: 'Poppins', sans-serif;
+  --font-logo: 'Bungee', 'Arial', sans-serif;
+
   --color-bg: #0E1016;
+  --color-tl:var(--color-accent);
   --color-surface: #2F3851;
   --color-footer: #0E1016;
   --color-accent: #E7FF00;
@@ -10,13 +14,28 @@
   --color-muted: #C0C6D8;
   --color-on-accent: #0D121C;
   --color-error: hsl(0, 95%, 49%);
+
   --radius-pill: 999px;
-  --radius-card: 20px;
-  @layer base {
-  body {
-    background-color: var(--color-bg);
-    color: var(--color-text);
-    font-family: var(--font-sans);
-  }
+  --radius-card: 24px;
 }
+@layer base {
+  body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+}
+.text-accent {
+  color: var(--color-accent);
+}
+.bg-accent {
+    background-color: var(--color-accent);
+}
+
+.bg-surface {
+    background-color: var(--color-surface);
+}
+
+.text-on-accent {
+    color: var(--color-on-accent);
 }
