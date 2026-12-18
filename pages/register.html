@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crear cuenta | Iguana Bank</title>
+
+    <!-- 1. Cargar las tipografías desde Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+
+    <!-- 2. Cargar el CDN de Tailwind v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="sm: lg: font-cuerpo bg-black mx-4 my-6 sm:mx-4 sm:my-4 lg:mx-30 lg:my-20 lg:overflow-hidden">
+    <div class="mx-auto max-w-3xl ">
+
+        <section id="formulario" class="flex flex-col justify-center bg-white rounded-4xl items-center px-1 sm:px-4 lg:px-15 py-10">
+            <div>
+                <header class="flex items-center gap-3 mb-4 sm:mb-4 sm:mt-4">
+                    <img src="../assets/SVG/naturaleza.svg" role="img" alt="icono" class="w-10 h-10 sm:w-12 sm:h-12 shrink-0">
+                    <h1 class="text-xl sm:text-2xl font-titulo font-bold">Iguana Bank</h1>
+                </header>
+
+                <div class="mb-4 sm:mb-6">
+                    <h2 class="text-3xl sm:text-5xl font-bold font-titulo">Crear una cuenta</h2>
+                    <p class="mt-2 text-sm sm:text-lg">Comienza a gestionar tus finanzas en pocos minutos.</p>
+                </div>
+
+                <form action="/registro" method="POST" class="grid grid-cols-1 sm:grid-cols-2 gap-x-5 gap-y-4 sm:gap-y-5">
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="nombre" class="text-sm lg:text-lg font-medium ">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej. Ana Pérez" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="cedula" class="text-sm lg:text-lg font-medium">Cédula</label>
+                        <input type="number" id="cedula" name="cedula" placeholder="Ej. 10203040" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="fecha-nacimiento" class="text-sm lg:text-lg font-medium">Fecha de nacimiento</label>
+                        <input type="date" id="fecha-nacimiento" name="fecha_nacimiento" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="celular" class="text-sm lg:text-lg font-medium">Celular</label>
+                        <div class="flex items-stretch rounded-lg border overflow-hidden">
+                            <div class="flex items-center gap-1.5 border-r px-3 py-2.5 text-base shrink-0">
+                                <svg width="24" height="16" viewBox="0 0 3 2" role="img" aria-label="Bandera de Colombia" class="shrink-0">
+                                    <rect width="3" height="1" y="0" fill="#FCD116" />
+                                    <rect width="3" height="0.5" y="1" fill="#003893" />
+                                    <rect width="3" height="0.5" y="1.5" fill="#CE1126" />
+                                </svg>
+                                <span>+57</span>
+                            </div>
+                            <input type="tel" id="celular" name="celular" placeholder="300 123 4567" required
+                                class="w-full min-w-0 px-3.5 py-2.5 text-base">
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col gap-1.5 sm:col-span-2">
+                        <label for="correo" class="text-sm lg:text-lg font-medium">Correo electrónico</label>
+                        <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-sm lg:text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="password" class="text-sm lg:text-lg font-medium">Contraseña</label>
+                        <input type="password" id="password" name="password" minlength="8"
+                            placeholder="Mínimo 8 caracteres" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-sm lg:text-base">
+                    </div>
+
+                    <div class="flex flex-col gap-1.5">
+                        <label for="confirmar-password" class="text-sm lg:text-lg font-medium">Confirmar contraseña</label>
+                        <input type="password" id="confirmar-password" name="confirmar_password" minlength="8"
+                            placeholder="Repite tu contraseña" required
+                            class="w-full rounded-lg border px-3.5 py-2.5 text-sm lg:text-base">
+                    </div>
+
+                    <div class="sm:col-span-2 flex items-start gap-2.5 mt-1">
+                        <input type="checkbox" id="terminos" name="terminos" required class="mt-2 shrink-0 accent-[#E7FF00]">
+                        <label for="terminos" class="text-xs sm:text-sm  lg:text-lg leading-relaxed">
+                            Acepto los <a href="/terminos" class="underline">Términos y condiciones</a> y la
+                            <a href="/privacidad" class="underline">Política de privacidad</a>
+                        </label>
+                    </div>
+
+                    <div class="sm:col-span-2 mt-1">
+                        <button type="submit" class="w-full rounded-lg px-5 py-3 text-sm lg:text-xl sm:text-base font-semibold cursor-pointer">
+                            Crear cuenta →
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="mt-6 sm:mt-3 text-center text-sm lg:text-lg">
+                ¿Ya tienes cuenta? <a href="login.html" class="underline font-medium">Inicia sesión</a>
+            </div>
+        </section>
+
+    </div>
+</body>
+
+</html>
